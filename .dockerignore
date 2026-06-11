@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.git/
+.gitignore
+tests/
+*.md
+Backend_DevOps_Assignment.pdf
+Word.txt
+.pytest_cache/

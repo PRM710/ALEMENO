@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.pytest_cache/
+*.egg-info/
+.idea/
+.vscode/
+data/
+
+# Assignment brief / source docs (not part of the deliverable)
+Backend_DevOps_Assignment.pdf
+Word.txt
